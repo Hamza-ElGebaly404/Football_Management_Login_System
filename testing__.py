@@ -13,6 +13,7 @@ class SingletonMeta(type):
             
         return cls._instances[cls]
 
+
 class EnterpriseLogger(metaclass=SingletonMeta):
     def __init__(self):
         self.logger = logging.getLogger("FC-Engine")
